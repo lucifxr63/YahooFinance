@@ -1,0 +1,7 @@
+serie,adf_stat,p_value,estacionaria
+BTC nivel,-1.2706,0.642535,False
+SPY nivel,-0.7443,0.834946,False
+BTC Δ1,-30.0573,0.0,True
+SPY Δ1,-76.1177,0.0,True
+BTC log-ret,-29.0676,0.0,True
+SPY log-ret,-18.1054,0.0,True

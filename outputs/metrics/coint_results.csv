@@ -1,0 +1,3 @@
+dirección,p_value,cointegradas
+BTC~SPY,0.919584,False
+SPY~BTC,0.975372,False
